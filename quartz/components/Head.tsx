@@ -124,6 +124,44 @@ export default (() => {
             return resource
           }
         })}
+        {/* GoatCounter 總瀏覽人次（頁尾顯示；統計由 configuration.analytics 載入 count.js） */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+(function () {
+  if (window.__gcTotalInit) return;
+  window.__gcTotalInit = true;
+  var countPromise = null;
+  function fetchTotal() {
+    if (!countPromise) {
+      countPromise = fetch("https://klchenhs.goatcounter.com/counter/TOTAL.json")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) { return d && d.count ? d.count : null; })
+        .catch(function () { return null; });
+    }
+    return countPromise;
+  }
+  function render() {
+    var footer = document.querySelector("footer");
+    if (!footer || footer.querySelector("#gc-total")) return;
+    fetchTotal().then(function (count) {
+      if (!count) return;
+      var f = document.querySelector("footer");
+      if (!f || f.querySelector("#gc-total")) return;
+      var p = document.createElement("p");
+      p.id = "gc-total";
+      p.textContent = "總瀏覽人次：" + count;
+      p.style.cssText = "opacity:0.7;font-size:0.85em;margin-top:0.5rem;";
+      f.appendChild(p);
+    });
+  }
+  document.addEventListener("nav", render);
+  if (document.readyState !== "loading") render();
+  else document.addEventListener("DOMContentLoaded", render);
+})();
+`,
+          }}
+        />
       </head>
     )
   }
