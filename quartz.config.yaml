@@ -5,7 +5,7 @@ configuration:
   enableSPA: true
   enablePopovers: true
   locale: zh-TW
-  baseUrl: tokyo-wiki.pages.dev # placeholder：部署到 Cloudflare Pages 後改成實際網域
+  baseUrl: tokyo-wiki.albert-klchenhs.workers.dev # placeholder：部署到 Cloudflare Pages 後改成實際網域
   ignorePatterns:
     - private
     - templates
