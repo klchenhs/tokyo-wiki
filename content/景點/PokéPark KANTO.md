@@ -2,7 +2,6 @@
 title: PokéPark KANTO
 type: 景點
 area: [讀賣樂園, 稻城]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "一起到寶可夢生活的世界中展開冒險吧！寶可夢首座戶外常設設施『PokéPark KANTO』"
   - "東京「讀賣樂園」怎麼去？電車＋纜車或巴士都可到"

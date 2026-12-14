@@ -2,7 +2,6 @@
 title: teamLab濱離宮
 type: 景點
 area: [濱離宮, 築地, 汐留]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "【東京】teamLab最新！400年江戶庭園化身夢幻光影森林「teamLab濱離宮」期間限定登場"
   - "teamLab點亮400年江戶名園！「teamLab 濱離宮」夜間特別展登場"

@@ -2,7 +2,6 @@
 title: GRANSTA東京站內購物
 type: 購物
 area: [東京車站]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "【GRANSTA完整指南】東京站內購物美食一篇搞定！必買必逛必吃18選"
   - "讓日本旅行更輕鬆更豐富！「Ekinaka (車站內)」之魅力大解析！"

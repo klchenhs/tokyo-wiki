@@ -2,7 +2,6 @@
 title: teamLab無界麻布台
 type: 景點
 area: [麻布台, 六本木]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "感受 teamLab無界與公共藝術的魅力！在麻布台Hills享受藝術之旅吧！"
 updated: 2026-12-12

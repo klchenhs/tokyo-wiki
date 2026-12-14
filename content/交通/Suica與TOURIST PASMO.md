@@ -2,7 +2,6 @@
 title: Suica與TOURIST PASMO
 type: 交通
 area: [東京]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "Suica西瓜卡怎麼買？成田羽田購卡、iPhone開卡與加值失敗"
   - "TOURIST PASMO哪裡買？羽田成田櫃檯、兒童卡與退款"

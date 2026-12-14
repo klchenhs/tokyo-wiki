@@ -2,7 +2,6 @@
 title: 虎之門Hills聖誕
 type: 主題
 area: [虎之門, 六本木]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "虎之門Hills聖誕2026｜主裝置日期、樓層與晚餐路線"
 updated: 2026-12-12

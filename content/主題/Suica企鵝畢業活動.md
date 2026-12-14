@@ -2,7 +2,6 @@
 title: Suica企鵝畢業活動
 type: 主題
 area: [東京]
-tags: [日本旅遊, 東京, wiki]
 sources:
   - "【Suica企鵝畢業】2026日本限定活動總整理！療癒新書推薦、彩繪列車、集章、冬季燈飾"
 updated: 2026-12-12
