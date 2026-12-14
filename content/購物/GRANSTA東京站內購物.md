@@ -28,5 +28,5 @@ GRANSTA 是 JR 東京站的站內商業設施，分四大區：GRANSTA 東京（
 
 ## 來源
 
-- 【GRANSTA完整指南】東京站內購物美食一篇搞定！必買必逛必吃18選
-- 讓日本旅行更輕鬆更豐富！「Ekinaka (車站內)」之魅力大解析！
+- [【GRANSTA完整指南】東京站內購物美食一篇搞定！必買必逛必吃18選](https://www.gltjp.com/zh-hant/article/item/20156/)
+- [讓日本旅行更輕鬆更豐富！「Ekinaka (車站內)」之魅力大解析！](https://www.gltjp.com/zh-hant/article/item/20519/)

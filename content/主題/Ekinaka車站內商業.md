@@ -25,5 +25,5 @@ Ekinaka 指車站驗票口內的商業空間（JR 東日本為主），價值在
 
 ## 來源
 
-- 讓日本旅行更輕鬆更豐富！「Ekinaka (車站內)」之魅力大解析！
-- 【GRANSTA完整指南】東京站內購物美食一篇搞定！必買必逛必吃18選
+- [讓日本旅行更輕鬆更豐富！「Ekinaka (車站內)」之魅力大解析！](https://www.gltjp.com/zh-hant/article/item/20519/)
+- [【GRANSTA完整指南】東京站內購物美食一篇搞定！必買必逛必吃18選](https://www.gltjp.com/zh-hant/article/item/20156/)

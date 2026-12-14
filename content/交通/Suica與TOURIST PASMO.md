@@ -72,5 +72,5 @@ updated: 2026-12-13
 
 ## 來源
 
-- Suica西瓜卡怎麼買？成田羽田購卡、iPhone開卡與加值失敗
-- TOURIST PASMO哪裡買？羽田成田櫃檯、兒童卡與退款
+- [Suica西瓜卡怎麼買？成田羽田購卡、iPhone開卡與加值失敗](https://todolist-japan.com/zh/suica-card-buy-setup-top-up/)
+- [TOURIST PASMO哪裡買？羽田成田櫃檯、兒童卡與退款](https://todolist-japan.com/zh/tourist-pasmo-airport/)

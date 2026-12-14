@@ -51,4 +51,4 @@ teamLab 無界（teamLab Borderless）是藝術團體 teamLab 的數位藝術博
 
 ## 來源
 
-- 感受 teamLab無界與公共藝術的魅力！在麻布台Hills享受藝術之旅吧！
+- [感受 teamLab無界與公共藝術的魅力！在麻布台Hills享受藝術之旅吧！](https://digjapan.travel/zh_tw/blog/id=12575)

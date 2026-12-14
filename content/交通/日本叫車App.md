@@ -55,4 +55,4 @@ updated: 2026-12-14
 
 ## 來源
 
-- 日本叫車App怎麼選？GO、Uber、DiDi服務範圍、付款方式與費用比較 - 完美行旅遊情報（WAmazing Discover）
+- [日本叫車App怎麼選？GO、Uber、DiDi服務範圍、付款方式與費用比較 - 完美行旅遊情報（WAmazing Discover）](https://tw.wamazing.com/media/article/japan-ride-app-comparison/)

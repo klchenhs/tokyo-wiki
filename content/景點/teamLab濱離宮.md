@@ -54,5 +54,5 @@ updated: 2026-12-13
 
 ## 來源
 
-- 【東京】teamLab最新！400年江戶庭園化身夢幻光影森林「teamLab濱離宮」期間限定登場
-- teamLab點亮400年江戶名園！「teamLab 濱離宮」夜間特別展登場
+- [【東京】teamLab最新！400年江戶庭園化身夢幻光影森林「teamLab濱離宮」期間限定登場](https://www.bubu-jp.com/archives/56811)
+- [teamLab點亮400年江戶名園！「teamLab 濱離宮」夜間特別展登場](https://livejapan.com/zh-tw/in-tokyo/in-pref-tokyo/in-tokyo_train_station/article-a0005957/)
