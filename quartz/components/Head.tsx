@@ -124,14 +124,29 @@ export default (() => {
             return resource
           }
         })}
-        {/* GoatCounter 總瀏覽人次（頁尾顯示；統計由 configuration.analytics 載入 count.js） */}
+        {/* 頁尾版本＋GoatCounter 總瀏覽人次。版本資訊在 content/version.json，
+            每次打包 content 時更新該檔即可；統計由 configuration.analytics 載入 count.js */}
         <script
           dangerouslySetInnerHTML={{
             __html: `
 (function () {
-  if (window.__gcTotalInit) return;
-  window.__gcTotalInit = true;
+  if (window.__siteMetaInit) return;
+  window.__siteMetaInit = true;
+  var versionPromise = null;
   var countPromise = null;
+  function fetchVersion() {
+    if (!versionPromise) {
+      versionPromise = fetch("/version.json")
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (d) {
+          return d && d.date && d.pages && d.articles
+            ? "版本 " + d.date + " · " + d.pages + " 頁 / " + d.articles + " 篇"
+            : null;
+        })
+        .catch(function () { return null; });
+    }
+    return versionPromise;
+  }
   function fetchTotal() {
     if (!countPromise) {
       countPromise = fetch("https://klchenhs.goatcounter.com/counter/TOTAL.json")
@@ -143,16 +158,22 @@ export default (() => {
   }
   function render() {
     var footer = document.querySelector("footer");
-    if (!footer || footer.querySelector("#gc-total")) return;
+    if (!footer || footer.querySelector("#site-meta")) return;
+    var p = document.createElement("p");
+    p.id = "site-meta";
+    p.style.cssText = "opacity:0.7;font-size:0.85em;margin-top:0.5rem;";
+    var versionSpan = document.createElement("span");
+    versionSpan.id = "site-version";
+    var countSpan = document.createElement("span");
+    countSpan.id = "gc-total";
+    p.appendChild(versionSpan);
+    p.appendChild(countSpan);
+    footer.appendChild(p);
+    fetchVersion().then(function (version) {
+      if (version) versionSpan.textContent = version;
+    });
     fetchTotal().then(function (count) {
-      if (!count) return;
-      var f = document.querySelector("footer");
-      if (!f || f.querySelector("#gc-total")) return;
-      var p = document.createElement("p");
-      p.id = "gc-total";
-      p.textContent = "總瀏覽人次：" + count;
-      p.style.cssText = "opacity:0.7;font-size:0.85em;margin-top:0.5rem;";
-      f.appendChild(p);
+      if (count) countSpan.textContent = "　總瀏覽人次：" + count;
     });
   }
   document.addEventListener("nav", render);
