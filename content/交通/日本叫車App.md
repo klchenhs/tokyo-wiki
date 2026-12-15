@@ -3,7 +3,7 @@ title: 日本叫車App
 type: 交通
 area: [日本全國, 東京]
 sources:
-  - "日本叫車App怎麼選？GO、Uber、DiDi服務範圍、付款方式與費用比較 - 完美行旅遊情報（WAmazing Discover）"
+  - "日本叫車App怎麼選？GO、Uber、DiDi服務範圍、付款方式與費用比較"
 updated: 2026-12-15
 ---
 
@@ -62,4 +62,4 @@ updated: 2026-12-15
 
 ## 來源
 
-- [日本叫車App怎麼選？GO、Uber、DiDi服務範圍、付款方式與費用比較 - 完美行旅遊情報（WAmazing Discover）](https://tw.wamazing.com/media/article/japan-ride-app-comparison/)
+- [日本叫車App怎麼選？GO、Uber、DiDi服務範圍、付款方式與費用比較](https://tw.wamazing.com/media/article/japan-ride-app-comparison/)
