@@ -5,7 +5,7 @@ area: [讀賣樂園, 稻城]
 sources:
   - "一起到寶可夢生活的世界中展開冒險吧！寶可夢首座戶外常設設施『PokéPark KANTO』"
   - "東京「讀賣樂園」怎麼去？電車＋纜車或巴士都可到"
-updated: 2026-12-12
+updated: 2026-12-15
 ---
 
 ## 摘要
@@ -41,6 +41,14 @@ PokéPark KANTO（寶可夢公園 關都）是寶可夢首座戶外常設設施�
 ## 相關頁面
 
 [[讀賣樂園]]、[[東京冬季燈飾]]
+
+## 資料補充（2026-12-15 官方查核）
+
+> 2026-12-15 依官方網站查核補充（來源連結見各項）；標「未補」者為官方尚未公布或查不到，須出發前再查。
+
+- **購票管道、開賣時間與指定日期規則**：日本居民用日文官網／官方 App（須會員註冊＋日本手機 SMS 認證），海外居民用官方授權英文 Official Web Ticket Store；抽選為入場前 3 個月、每月 1–12 日申請、月底前付款，另有部分先著販售；2026 年 10 月起抽選於日本時間 19:00 開始（如 2027 年 1 月入場於 2026-10-01 19:00 開始），票券指定日期 [來源](https://www.pokepark-kanto.co.jp/ppark/ticketInfo/type/index?languageKind=ja_JP)
+- **2027 年 1 月休園日；兒童票價**：1 月休園 1、7、12–14、18–21、28 日；兒童（3–12 歲）依日期分級：Town Pass ¥2,800／3,000／3,300、Trainer’s Pass ¥4,700／5,100／5,600、Ace Trainer’s Pass ¥11,000／12,000／13,000（兒童價為引用官網之整理，購票時以官網日曆為準）[來源](https://www.pokepark-kanto.co.jp/ppark/schedule/calendar/index)
+- **整理券對象與方式**：僅官方 App 可取，讀賣樂園入園後登記：2027 年 1 月底前 10:45 後、2 月起 9:45 後；對象含 Pokémon Daisuki Shop（先著入場時間）、Pokémon Fureai House（先著）、Kayatsuri Gym Show（抽選座席）等 [來源](https://www.pokepark-kanto.co.jp/ppark/about/app/index?languageKind=ja_JP)
 
 ## 來源
 

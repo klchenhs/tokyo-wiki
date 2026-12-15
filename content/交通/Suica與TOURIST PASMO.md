@@ -5,7 +5,7 @@ area: [東京]
 sources:
   - "Suica西瓜卡怎麼買？成田羽田購卡、iPhone開卡與加值失敗"
   - "TOURIST PASMO哪裡買？羽田成田櫃檯、兒童卡與退款"
-updated: 2026-12-13
+updated: 2026-12-15
 ---
 
 ## 摘要
@@ -68,6 +68,14 @@ updated: 2026-12-13
 ## 相關頁面
 
 [[Suica企鵝畢業活動]]、[[淺草交通]]、[[羽田機場限定商品]]、[[東京購物優惠券]]、[[交通/東京交通系統總覽|東京交通系統總覽]]
+
+## 資料補充（2026-12-15 官方查核）
+
+> 2026-12-15 依官方網站查核補充（來源連結見各項）；標「未補」者為官方尚未公布或查不到，須出發前再查。
+
+- **Welcome Suica Mobile 境外開卡名單是否仍含台灣、線上加值限制（未補）**：官方尚未公布／查不到，須出發前查。JR東日本現行頁僅述「部分國家依法限制下載／加值、須開定位、入境前可能無法開卡加值」，未在開頁內容列出國別名單，無法確認台灣是否仍在名單；加值須以 Apple Pay 卡片、有效期 180 天 [來源](https://www.jreast.co.jp/multi/wsmlp/)
+- **海外 Android 相容機型與推出日期未定**：JR東日本 2026-04-21 公告：2027 年上半期起，2027 年以降海外販售的 Samsung Galaxy 可用 Welcome Suica Mobile，販售地區與對應機型待公布；現行仍為 iOS [來源](https://www.JReast.co.jp/press/2026/20260421_ho02.pdf)
+- **Welcome Suica 市區指定購買據點名稱、地址與營業時間（未補）**：官方尚未公布／查不到，須出發前查。官方列市區據點：JR東日本駅たびコンシェルジュ（東京、澀谷、新宿、池袋、上野、橫濱）、JAPAN RAIL CAFE TOKYO、TAKANAWA GATEWAY Travel Service Center（2025-03-27 起，每人原則 1 枚）；各據點地址／營業時間該頁未載，未補 [來源](https://www.jreast.co.jp/multi/welcomesuica/purchase.html)
 
 ## 來源
 
